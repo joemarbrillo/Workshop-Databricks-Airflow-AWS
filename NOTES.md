@@ -25,7 +25,7 @@ Our dataset are XML files to be processed from Databricks.
 
 > For data quality, let's use Databricks DQX
 
-
+[`The complete Databricks Notebooks`](databricks_notebooks/)
 
 
 ```bash
